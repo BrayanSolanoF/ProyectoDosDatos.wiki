@@ -1,1 +1,1 @@
-.
+* Se presenta Bug al momento de cargar archivos de tipo .docx por falta de librerias externas.
