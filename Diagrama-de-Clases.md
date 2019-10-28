@@ -1,1 +1,1 @@
-![](DiagramaClases.png)
+![](https://github.com/BrayanSolanoF/ProyectoDosDatos/blob/master/DiagramaClases.png)
