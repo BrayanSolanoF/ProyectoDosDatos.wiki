@@ -1,1 +1,1 @@
-.
+![](https://github.com/BrayanSolanoF/ProyectoDosDatos/blob/master/Plan%20de%20iteraciones.png)
